@@ -6,11 +6,6 @@ dist/
 build/
 
 # Local environment files
-.env
-.env.local
-.env.development
-.env.test
-.env.production
 
 # Log files
 npm-debug.log*
@@ -22,7 +17,6 @@ yarn-error.log*
 Thumbs.db
 
 # IDE/editor specific
-.vscode/
 .idea/
 *.suo
 *.ntvs*
@@ -47,3 +41,7 @@ android/
 
 # Firebase cache
 .firebase/
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
